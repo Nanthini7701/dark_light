@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dark / Light Mode Toggle</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1 class="title">Dark / Light Mode</h1>
+      <button id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Toggle dark or light mode">
+        <span class="visually-hidden">Toggle theme</span>
+        <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.75a.75.75 0 0 1 .75-.75h0a.75.75 0 0 1 0 1.5h0A.75.75 0 0 1 12 4.75zM12 19.25a.75.75 0 0 1-.75.75h0a.75.75 0 0 1 0-1.5h0A.75.75 0 0 1 12 19.25zM4.75 12a.75.75 0 0 1-.75-.75v0a.75.75 0 0 1 1.5 0v0A.75.75 0 0 1 4.75 12zM19.25 12a.75.75 0 0 1 .75.75v0a.75.75 0 0 1-1.5 0v0A.75.75 0 0 1 19.25 12zM7.05 7.05a.75.75 0 0 1 1.06-1.06h0a.75.75 0 0 1-1.06 1.06zM15.89 15.89a.75.75 0 0 1 1.06-1.06h0a.75.75 0 0 1-1.06 1.06zM7.05 16.95a.75.75 0 0 1-1.06 1.06h0a.75.75 0 0 1 1.06-1.06zM15.89 8.11a.75.75 0 0 1 1.06 1.06h0a.75.75 0 0 1-1.06-1.06zM12 8a4 4 0 1 1 0 8a4 4 0 0 1 0-8z"></path></svg>
+        <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3A7 7 0 0 0 21 12.79z"></path></svg>
+        <span class="toggle-knob" aria-hidden="true"></span>
+      </button>
+    </header>
+
+    <section class="content">
+      <p class="lead">Switch between a crisp light theme and a cozy dark theme. Your choice will be saved and restored automatically.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>Responsive</h3>
+          <p>Works on any screen size — mobile-first and responsive layout.</p>
+        </article>
+        <article class="card">
+          <h3>Accessible</h3>
+          <p>Keyboard-friendly toggle and ARIA attributes included.</p>
+        </article>
+        <article class="card">
+          <h3>Smooth</h3>
+          <p>Smooth color transition and a small icon animation on toggle.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer class="footer">Made with ❤️ </footer>
+  </main>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
